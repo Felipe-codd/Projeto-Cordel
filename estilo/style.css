@@ -56,14 +56,14 @@ section{
     padding-left: 30px;
     line-height: 2em;
     font-family: var(--fonte3);
-    font-size: 4vw;
+    font-size: 4.3vw;
     font-weight: bold;
     
 
 }
 
 section > p{
-    padding-bottom: 40px;
+    padding-bottom: 45px;
 }
 
 section.normal{
